@@ -17,7 +17,7 @@ def download():
 
     ydl_opts = {
         'outtmpl': output_path,
-        'format': 'bestvideo[height<=720]+bestaudio/best[height<=720]/best',
+        'format': 'best[ext=mp4][height<=720][vcodec!=none][acodec!=none]',
         'quiet': True
     }
 
